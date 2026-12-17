@@ -1,0 +1,28 @@
+[
+ {
+  "shape": "Narrative Workflow",
+  "theme": "solstice",
+  "axes": "dark/high-contrast-serif/warm",
+  "hero": "Poster",
+  "nav": "edge-aligned",
+  "footer": "letter close",
+  "imagery": "photographs, user 8",
+  "photos": [],
+  "entry": "index.html",
+  "fingerprint": "narrative/poster/edge/letter/dusk/rail",
+  "sections": [
+   "Hero",
+   "Split",
+   "Rows in well",
+   "Schedule band",
+   "Rail",
+   "Schedule close",
+   "Footer"
+  ],
+  "signature": "the real facade full-bleed under the fraktur wordmark",
+  "waived": [],
+  "prompt": "Website für das Trappentreustüberl, urige Münchner Kneipe",
+  "date": "2026-12-17",
+  "mode": "build"
+ }
+]
