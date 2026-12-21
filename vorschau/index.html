@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trappentreustüberl – die 5 Sterne Boazn im Münchner Westend</title>
+  <meta name="claude:search" content="Entwurf einer Website für eine urige Münchner Kneipe im Westend. Man scrollt durch Fotos von Fassade, Stube und Dartecke, Öffnungszeiten, Darts-Termine, Galerie und Anfahrt. Warme Brauntöne, Creme und Gold, Frakturschrift-Logo, schwebende Navigation. Kneipen-Website, Pub-Homepage, Website-Vorschau.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Urige Münchner Kneipe in der Trappentreustraße 31: Bier vom Fass, gutbürgerliches Tagesgericht, Darts mit MDC Ranking und Plätze im Freien. Dienstag bis Samstag ab 11 Uhr.">
+  <meta name="theme-color" content="#3a2622">
+  <link rel="preload" href="fonts/marcellus-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="draft" aria-hidden="true">Entwurf · Vorschau</div>
+
+  <a class="skip" href="#main">Zum Inhalt springen</a>
+
+  <!-- Leiste ganz oben -->
+  <div class="topbar">
+    <div class="wrap">
+      <span class="topbar__brand"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg><span>5 Sterne Boazn</span></span>
+      <div class="topbar__links">
+        <a href="#anfahrt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>So finden Sie uns</a>
+        <a href="tel:+491744444642"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 1.9.7 2.8a2 2 0 01-.5 2.1L8 9.9a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.8.7a2 2 0 011.7 2z"/></svg>0174 4444642</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Schwebende Navigation -->
+  <header class="nav" aria-label="Hauptnavigation">
+    <div class="nav__inner">
+      <div class="nav__left">
+        <button class="burger" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="menu" data-menu-open><span></span></button>
+        <a class="nav__link" href="#entdecken">Getränke</a>
+      </div>
+      <a class="logo" href="index.html" aria-label="Trappentreustüberl, Startseite">Trappentreu-Stüberl</a>
+      <div class="nav__right">
+        <a class="nav__link" href="galerie.html">Galerie</a>
+        <a class="btn" href="tel:+491744444642">Reservieren</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menü -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menü" hidden>
+    <button class="menu__close" type="button" aria-label="Menü schließen" data-menu-close>×</button>
+    <nav class="menu__nav" aria-label="Menü">
+      <a href="index.html">Startseite</a>
+      <a href="#entdecken">Getränke &amp; Essen</a>
+      <a href="#darts">Darts</a>
+      <a href="galerie.html">Galerie</a>
+      <a href="#zeiten">Öffnungszeiten</a>
+      <a href="#anfahrt">So finden Sie uns</a>
+      <div class="menu__meta">
+        <span>Trappentreustraße 31, 80339 München</span>
+        <a href="tel:+491744444642">0174 4444642</a>
+      </div>
+    </nav>
+    <div class="menu__photo"><img src="images/tresen.webp" width="1200" height="1600" alt="" loading="lazy"></div>
+  </div>
+
+  <main id="main">
+    <!-- Hero mit Bildwechsel -->
+    <section class="hero" aria-label="Willkommen">
+      <ul class="hero__slides" data-slides>
+        <li class="is-active"><img src="images/hero-fassade.webp" srcset="images/hero-fassade-800.webp 800w, images/hero-fassade.webp 1360w" sizes="100vw" width="1360" height="768" alt="Die Fassade des Trappentreustüberls mit Schild, Sternen an den Fenstern und Biertischen davor" fetchpriority="high" style="object-position: 55% 50%"></li>
+        <li><img src="images/hero-stube.webp" srcset="images/hero-stube-800.webp 800w, images/hero-stube.webp 1360w" sizes="100vw" width="1360" height="768" alt="Die Stube mit Holztisch, Eckbank und Lichterkette im warmen Licht" loading="lazy"></li>
+        <li><img src="images/hero-dartecke.webp" srcset="images/hero-dartecke-800.webp 800w, images/hero-dartecke.webp 1360w" sizes="100vw" width="1360" height="768" alt="Die Dartecke hinter der Tannengirlande mit Christbaum und Dartautomat" loading="lazy" style="object-position: 60% 50%"></li>
+      </ul>
+      <div class="hero__content wrap">
+        <h1>Willkommen im Trappentreustüberl</h1>
+      </div>
+      <div class="hero__controls">
+        <button class="round" type="button" data-hero-prev aria-label="Vorheriges Bild"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="round" type="button" data-hero-toggle aria-label="Bildwechsel anhalten"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-icon-pause><rect x="7" y="5" width="3.5" height="14"/><rect x="13.5" y="5" width="3.5" height="14"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" data-icon-play hidden><path d="M8 5l11 7-11 7z"/></svg></button>
+        <button class="round" type="button" data-hero-next aria-label="Nächstes Bild"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+      <a class="hero__down" href="#willkommen" aria-label="Nach unten scrollen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a>
+    </section>
+
+    <!-- Intro -->
+    <section class="intro" id="willkommen">
+      <div class="wrap">
+        <svg class="intro__mark reveal" viewBox="0 0 120 64" fill="currentColor" role="img" aria-label="Fünf Sterne">
+          <path d="M12 30l3 6.6 7.1.7-5.4 4.6 1.6 7L12 45.2l-6.3 3.7 1.6-7L2 37.3l7.1-.7z"/>
+          <path d="M36 16l3 6.6 7.1.7-5.4 4.6 1.6 7L36 31.2l-6.3 3.7 1.6-7L26 23.3l7.1-.7z"/>
+          <path d="M60 8l3.4 7.4 8 .8-6 5.2 1.8 7.9L60 25.1l-7.2 4.2 1.8-7.9-6-5.2 8-.8z"/>
+          <path d="M84 16l3 6.6 7.1.7-5.4 4.6 1.6 7L84 31.2l-6.3 3.7 1.6-7L74 23.3l7.1-.7z"/>
+          <path d="M108 30l3 6.6 7.1.7-5.4 4.6 1.6 7-6.3-3.7-6.3 3.7 1.6-7-5.3-4.6 7.1-.7z"/>
+          <path d="M18 58c26-10 58-10 84 0" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <p class="reveal" style="--d:1">Das Trappentreustüberl, heute auch als 5 Sterne Boazn bekannt, ist eine kleine, urige Kneipe auf der Schwanthalerhöhe im Münchner Westend. Holz an den Wänden, Stein am Tresen, Hocker aus Baumstämmen und Bier vom Fass: Hier kommt man mit dem Nachbarn ins Gespräch, wirft ein paar Pfeile und bleibt meist länger als geplant. Kein Schickimicki, sondern ein echtes Wohnzimmer mitten in der Stadt.</p>
+      </div>
+    </section>
+
+    <!-- Entdecken -->
+    <section class="explore" id="entdecken" aria-labelledby="explore-title">
+      <div class="wrap">
+        <h2 class="title reveal" id="explore-title">Entdecken</h2>
+        <div class="cards-2">
+          <article class="card card--side reveal">
+            <div class="card__img"><img src="images/tresen-seite-600.webp" srcset="images/tresen-seite-600.webp 600w, images/tresen-seite.webp 1200w" sizes="(min-width: 980px) 300px, 100vw" width="1200" height="1600" alt="Ein Weißbier am Tresen beim Fenster" loading="lazy"></div>
+            <div class="card__body">
+              <h3>Getränke &amp; Essen</h3>
+              <p>Münchner Bier und Weißbier vom Fass, ein Schnaps dazu und mittags ein gutbürgerliches Tagesgericht. Bezahlt wird bar.</p>
+              <a class="btn" href="#zeiten">Öffnungszeiten</a>
+            </div>
+          </article>
+          <article class="card card--side reveal" style="--d:1">
+            <div class="card__img"><img src="images/stube-600.webp" srcset="images/stube-600.webp 600w, images/stube.webp 1200w" sizes="(min-width: 980px) 300px, 100vw" width="1200" height="1600" alt="Die Stube mit Eckbank und Holztisch" loading="lazy"></div>
+            <div class="card__body">
+              <h3>Feiern in der Stube</h3>
+              <p>Geburtstag, Stammtisch oder Weihnachtsfeier: In der Stube mit Eckbank und Lichternetz ist Platz für Ihre Runde. Rufen Sie uns einfach an.</p>
+              <a class="btn" href="tel:+491744444642">Anfragen</a>
+            </div>
+          </article>
+        </div>
+        <div class="cards-3">
+          <article class="card card--top reveal">
+            <div class="card__img"><img src="images/hinter-der-bar-600.webp" width="600" height="800" alt="Hinter der Bar mit alten Uhren und Gläserregalen" loading="lazy" style="object-position: 50% 35%"></div>
+            <div class="card__body">
+              <h3>Galerie</h3>
+              <p>Ein Blick ins Stüberl, vom Gehsteig bis hinter die Bar, bevor Sie vorbeikommen.</p>
+              <a class="btn" href="galerie.html">Zur Galerie</a>
+            </div>
+          </article>
+          <article class="card card--top reveal" style="--d:1">
+            <div class="card__img"><img src="images/dartautomaten-600.webp" width="600" height="800" alt="Zwei Dartautomaten an der Steinwand" loading="lazy" style="object-position: 50% 55%"></div>
+            <div class="card__body">
+              <h3>Darts</h3>
+              <p>Zwei Automaten in der eigenen Ecke, dienstags und freitags MDC Ranking.</p>
+              <a class="btn" href="#darts">Zu den Terminen</a>
+            </div>
+          </article>
+          <article class="card card--top reveal" style="--d:2">
+            <div class="card__img"><img src="images/fassade-seite-600.webp" width="600" height="800" alt="Biertische und Stühle vor der Fassade" loading="lazy" style="object-position: 50% 75%"></div>
+            <div class="card__body">
+              <h3>Draußen sitzen</h3>
+              <p>Bei schönem Wetter stehen Tische und Bierbänke direkt an der Trappentreustraße.</p>
+              <a class="btn" href="#anfahrt">So finden Sie uns</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dunkles Band mit Bildkarussell -->
+    <section class="band on-dark" id="darts" aria-labelledby="band-title">
+      <div class="wrap band__grid">
+        <div class="carousel reveal" data-carousel>
+          <div class="carousel__frame">
+            <img class="is-active" src="images/fassade-600.webp" srcset="images/fassade-600.webp 600w, images/fassade.webp 1200w" sizes="(min-width: 980px) 520px, 100vw" width="1200" height="1600" alt="Die Fassade mit Schild Trappentreu-Stüberl" loading="lazy">
+            <img src="images/tresen-600.webp" srcset="images/tresen-600.webp 600w, images/tresen.webp 1200w" sizes="(min-width: 980px) 520px, 100vw" width="1200" height="1600" alt="Der lange Tresen mit Hockern aus Baumstämmen" loading="lazy">
+            <img src="images/dartautomaten-600.webp" srcset="images/dartautomaten-600.webp 600w, images/dartautomaten.webp 1200w" sizes="(min-width: 980px) 520px, 100vw" width="1200" height="1600" alt="Die zwei Dartautomaten" loading="lazy">
+            <img src="images/stube-600.webp" srcset="images/stube-600.webp 600w, images/stube.webp 1200w" sizes="(min-width: 980px) 520px, 100vw" width="1200" height="1600" alt="Die Stube mit Eckbank" loading="lazy">
+            <img src="images/hinter-der-bar-600.webp" srcset="images/hinter-der-bar-600.webp 600w, images/hinter-der-bar.webp 1200w" sizes="(min-width: 980px) 520px, 100vw" width="1200" height="1600" alt="Hinter der Bar" loading="lazy">
+          </div>
+          <div class="carousel__nav">
+            <button class="round" type="button" data-prev aria-label="Vorheriges Bild"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+            <button class="round" type="button" data-next aria-label="Nächstes Bild"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+            <div class="dots" data-dots></div>
+          </div>
+        </div>
+        <div class="band__text">
+          <h2 class="title title--left reveal" id="band-title">Trappentreustüberl, Westend</h2>
+          <ul class="features reveal" style="--d:1">
+            <li>Bier vom Fass</li>
+            <li>Zwei Dartautomaten</li>
+            <li>MDC Ranking Di ab 19 Uhr</li>
+            <li>MDC Ranking Fr ab 20 Uhr</li>
+            <li>Tagesgericht mittags</li>
+            <li>Sitzplätze im Freien</li>
+            <li>Feiern auf Anfrage</li>
+            <li>Nur Barzahlung</li>
+          </ul>
+          <a class="btn reveal" style="--d:2" href="tel:+491744444642">Tisch reservieren</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Öffnungszeiten -->
+    <section class="times" id="zeiten" aria-labelledby="times-title">
+      <div class="wrap">
+        <h2 class="title reveal" id="times-title">Öffnungszeiten</h2>
+        <div class="times__grid">
+          <div class="reveal">
+            <h3>Öffnungszeiten</h3>
+            <table class="hours">
+              <caption class="visually-hidden">Öffnungszeiten des Trappentreustüberls</caption>
+              <tbody>
+                <tr data-day="1" class="is-closed"><th scope="row">Montag</th><td>Ruhetag</td></tr>
+                <tr data-day="2"><th scope="row">Dienstag</th><td>11:00 – 23:00</td></tr>
+                <tr data-day="3"><th scope="row">Mittwoch</th><td>11:00 – 23:00</td></tr>
+                <tr data-day="4"><th scope="row">Donnerstag</th><td>11:00 – 23:00</td></tr>
+                <tr data-day="5"><th scope="row">Freitag</th><td>11:00 – 02:00</td></tr>
+                <tr data-day="6"><th scope="row">Samstag</th><td>11:00 – 02:00</td></tr>
+                <tr data-day="0" class="is-closed"><th scope="row">Sonntag</th><td>Ruhetag</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="times__darts reveal" style="--d:1">
+            <h3>Darts im Stüberl</h3>
+            <dl>
+              <div><dt>Dienstag</dt><dd>MDC Ranking ab 19 Uhr</dd></div>
+              <div><dt>Freitag</dt><dd>MDC Ranking ab 20 Uhr</dd></div>
+              <div><dt>Sonst</dt><dd>Freies Spiel zu allen Öffnungszeiten</dd></div>
+            </dl>
+            <p class="times__note" data-status>Dienstag bis Samstag ab 11 Uhr geöffnet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- So finden Sie uns -->
+    <section class="find" id="anfahrt" aria-labelledby="find-title">
+      <div class="wrap">
+        <h2 class="title reveal" id="find-title">So finden Sie uns</h2>
+        <div class="find__grid reveal">
+          <div class="find__panel on-dark">
+            <h3>Adresse</h3>
+            <address>Trappentreustüberl, Trappentreustraße 31, 80339 München</address>
+            <div class="row">
+              <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Trappentreustra%C3%9Fe%2031%2C%2080339%20M%C3%BCnchen" target="_blank" rel="noopener">Auf der Karte</a>
+              <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=Trappentreustra%C3%9Fe%2031%2C%2080339%20M%C3%BCnchen" target="_blank" rel="noopener">Route planen</a>
+            </div>
+            <h3>Kontakt</h3>
+            <p>Fragen, Reservierung oder Feier? Rufen Sie uns an, wir sind gerne für Sie da.</p>
+            <div class="row"><a class="btn" href="tel:+491744444642">0174 4444642</a></div>
+          </div>
+          <div class="map" data-map>
+            <img src="images/fassade-seite-600.webp" width="600" height="800" alt="" loading="lazy">
+            <div class="map__consent">
+              <p>Trappentreustraße 31, 80339 München</p>
+              <a class="btn btn--on-dark" href="https://www.google.com/maps/search/?api=1&amp;query=Trappentreustra%C3%9Fe%2031%2C%2080339%20M%C3%BCnchen" target="_blank" rel="noopener">In Google Maps öffnen</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer on-dark">
+    <div class="wrap">
+      <div class="footer__brand"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z"/></svg>5 Sterne Boazn</div>
+      <div class="footer__grid">
+        <div>
+          <h4>Schnell zu</h4>
+          <nav class="footer__links" aria-label="Schnell zu">
+            <a href="#entdecken">Getränke</a>
+            <a href="#zeiten">Öffnungszeiten</a>
+            <a href="galerie.html">Galerie</a>
+            <a href="#anfahrt">Anfahrt</a>
+            <a href="#darts">Darts</a>
+            <a href="tel:+491744444642">Kontakt</a>
+          </nav>
+        </div>
+        <div class="footer__center">
+          <a class="logo logo--big" href="index.html" aria-label="Trappentreustüberl, Startseite">Trappentreu-Stüberl</a>
+          <dl>
+            <div><dt>Adresse</dt><dd>Trappentreustraße 31, 80339 München</dd></div>
+            <div><dt>Telefon</dt><dd><a href="tel:+491744444642">0174 4444642</a></dd></div>
+            <div><dt>Bezahlung</dt><dd>Nur Bargeld</dd></div>
+          </dl>
+        </div>
+        <div class="footer__right">
+          <h4>Darts im Stüberl</h4>
+          <p>Zwei Automaten, zweimal pro Woche Ranking.</p>
+          <ul>
+            <li>MDC Ranking dienstags ab 19 Uhr</li>
+            <li>MDC Ranking freitags ab 20 Uhr</li>
+            <li>Freies Spiel zu allen Öffnungszeiten</li>
+          </ul>
+          <a class="btn btn--on-dark" href="#darts">Mehr zum Darten</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Trappentreustüberl</span>
+        <nav aria-label="Rechtliches">
+          <a href="impressum.html">Impressum</a>
+          <a href="impressum.html#datenschutz">Datenschutz</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js" defer></script>
+</body>
+</html>
